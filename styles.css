@@ -257,7 +257,7 @@ a.pic__frame:focus-visible { outline: 2px solid var(--color-focus); outline-offs
 /* ---------- colophon ---------- */
 .colophon { padding-block: var(--space-3xl) var(--space-2xl); }
 .colophon .container { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); align-items: start; }
-.colophon img { grid-column: 1 / span 1; width: 64px; height: 64px; border-radius: 50%; }
+.colophon img { grid-column: 1 / span 1; width: 64px; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 .colophon p { grid-column: 2 / span 7; font-size: var(--text-sm); color: var(--color-ink-2); }
 .colophon ul { grid-column: 10 / span 3; margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-xs); font-size: var(--text-sm); }
 .colophon a { color: var(--color-ink); }
@@ -307,6 +307,7 @@ a.pic__frame:focus-visible { outline: 2px solid var(--color-focus); outline-offs
   .person--lead { grid-column: auto; grid-template-columns: minmax(0, 1fr); }
   .facts, .facts--3 { grid-template-columns: minmax(0, 1fr); }
   .next { padding: var(--space-lg) var(--space-md); }
+  .colophon img, .colophon p, .colophon ul { grid-column: 1 / -1; }
   .unis thead { display: none; }
   .unis tr { display: grid; padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
   .unis td { border: 0; padding: var(--space-2xs) 0; }
